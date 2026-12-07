@@ -1,0 +1,17 @@
+.post-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin: 10px auto;
+  max-width: 600px;
+  overflow: hidden;
+}
+
+.post-header {
+  background: #e7e7e7;
+  padding: 8px 12px;
+  font-weight: bold;
+}
+
+.post-body {
+  padding: 12px;
+}
